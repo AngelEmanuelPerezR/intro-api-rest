@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitoreo IoT - MockAPI</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">IoT Monitoreo</a>
+      <div class="d-flex">
+        <a href="index.html" class="btn btn-outline-light">Ir a Control</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main class="container my-4">
+    <h3>Monitoreo en Tiempo Casi Real</h3>
+    <p class="text-muted">Últimos 10 registros enviados</p>
+
+    <!-- Tabla -->
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Dispositivo</th>
+          <th>Status</th>
+          <th>IP</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+      <tbody id="tablaMonitoreo">
+        <!-- Se insertan dinámicamente -->
+      </tbody>
+    </table>
+
+    <!-- Último status -->
+    <div class="alert alert-info" id="ultimoStatus">Último status: ---</div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-auto">
+    <p>Desarrollado por Angel Emanuel Pérez Romero - Ingeniería en Sistemas Computacionales</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="js/monitoreo.js"></script>
+</body>
+</html>
